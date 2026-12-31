@@ -1,0 +1,51 @@
+# ck0xDev — Chintan Kukadiya
+
+> Web Developer, Frontend Developer, Web Designer, and Video Editor based in Surat, Gujarat, India.
+
+## Who is Chintan Kukadiya (ck0xDev)?
+Chintan Kukadiya (CK / ck0xDev) is a web developer, designer, and video editor based in Surat, Gujarat, India. He completed his schooling at Harikrushna Vidhyalaya, Surat (2022–2023), and earned his Bachelor of Computer Applications (BCA) from Veer Narmad South Gujarat University (VNSGU) in 2026 with a final CGPA of 6.56/10. He completed a six-month Frontend Developer internship at Sughosh Technolab, Surat (Dec 2025 – May 2026).
+
+He currently works as a wedding video editor at Studio X while taking on freelance web development and design projects. He is also building his own venture, Studio Plexus (https://studio-plexus.ck0x.me/).
+
+Beyond client work, he explores how systems work from the ground up and has built two small language models (SLMs/LLMs) from scratch that run on a CPU.
+
+## Core Skills & Focus Areas
+- Web Development & Frontend Engineering (Next.js, React, TypeScript, HTML, CSS, JavaScript, Tailwind CSS)
+- Web Design & Minimalist UI/UX
+- Motion & Interactive Interfaces (GSAP, Lenis, Canvas 2D)
+- Video Editing (Wedding Video Editing at Studio X)
+- Machine Learning & Small Language Models (CPU-runnable LLMs/SLMs, Ollama, Hugging Face)
+
+## Selected Web Projects
+1. Studio Plexus — https://studio-plexus.ck0x.me/ (Web venture being built by Chintan Kukadiya and team.)
+2. Socio Theory Lab — https://www.sociotheorylab.com/in (Live web project showcased in the portfolio.)
+3. Antaraa The Retreat — https://www.antaraatheretreat.com/ (Live hospitality web project showcased in the portfolio.)
+
+## Timeline (Education & Work)
+- Harikrushna Vidhyalaya (2022 – 2023): Higher Secondary Education, Surat, Gujarat.
+- Veer Narmad South Gujarat University / VNSGU (2023 – 2026): Bachelor of Computer Applications (BCA), Final CGPA: 6.56/10.
+- Sughosh Technolab (Dec 2025 – May 2026): Frontend Developer Intern — responsive web pages (HTML, CSS, JavaScript), UI implementation, bug fixing, Git/GitHub workflows, responsiveness and UX improvements.
+- Studio X (Currently Working): Wedding Video Editor, Surat, Gujarat.
+
+## Frequently Asked Questions (Q&A)
+
+### Who is Chintan Kukadiya / ck0xDev?
+Chintan Kukadiya, known online as ck0xDev (or ck0x / CK), is a Web Developer, Web Designer, and Video Editor from Surat, Gujarat, India. He holds a BCA degree from VNSGU (2026) and is building Studio Plexus.
+
+### What does ck0xDev specialize in?
+He specializes in web development and frontend engineering (Next.js, React, TypeScript, Tailwind CSS, HTML, CSS, JavaScript), minimalist web design and UI/UX, interactive interfaces, and wedding video editing. He also builds small language models (SLMs) from scratch that run on CPU, published on Ollama and Hugging Face.
+
+### Where is ck0xDev based?
+Surat, Gujarat, India.
+
+### How to contact ck0xDev?
+Email him directly at work@ck0x.me or use the contact form at https://ck0x.me#contact. He is also reachable on GitHub, LinkedIn, X, Hugging Face, and Ollama.
+
+## Contact & Official Profiles
+- Website: https://ck0x.me
+- Email: work@ck0x.me
+- GitHub: https://github.com/ck0xdev
+- Hugging Face: https://huggingface.co/ck0x
+- Ollama: https://ollama.com/ck0x
+- LinkedIn: https://www.linkedin.com/in/ck0xdev/
+- X: https://x.com/ck0xdev

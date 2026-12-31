@@ -1,0 +1,30 @@
+# ck0xDev (Chintan Kukadiya)
+
+> Personal portfolio of Chintan Kukadiya (ck0xDev), a Web Developer, Frontend Developer, Web Designer, and Video Editor based in Surat, Gujarat, India. Builds clean web applications, Studio Plexus, and small language models (SLMs) from scratch that run on CPU.
+
+## Primary Pages & Files
+- [Portfolio Home](https://ck0x.me): Full overview including bio, selected web projects, education and work timeline, and contact form.
+- [Full Markdown Profile](https://ck0x.me/llms-full.txt): Plain-text summary and Q&A covering Chintan Kukadiya's background, skills, projects, timeline, and links.
+
+## Featured Work
+- [Studio Plexus](https://studio-plexus.ck0x.me/): Web venture being built by Chintan Kukadiya (ck0xDev) and team.
+- [Socio Theory Lab](https://www.sociotheorylab.com/in): Live web project showcased in the portfolio.
+- [Antaraa The Retreat](https://www.antaraatheretreat.com/): Live hospitality web project showcased in the portfolio.
+
+## Experience & Education
+- **Studio X** (Currently Working): Wedding Video Editor, Surat, Gujarat.
+- **Sughosh Technolab** (Dec 2025 – May 2026): Frontend Developer Intern, Surat, Gujarat.
+- **VNSGU** (2023 – 2026): Bachelor of Computer Applications (BCA), Final CGPA 6.56/10.
+- **Harikrushna Vidhyalaya** (2022 – 2023): Higher Secondary Education, Surat, Gujarat.
+
+## Machine Learning & Models
+- [Ollama Profile](https://ollama.com/ck0x): Two small language models built from scratch that run on CPU.
+- [Hugging Face Profile](https://huggingface.co/ck0x): Models and experiments by ck0x.
+
+## Contact & Profiles
+- Email: work@ck0x.me
+- [GitHub](https://github.com/ck0xdev)
+- [Hugging Face](https://huggingface.co/ck0x)
+- [Ollama](https://ollama.com/ck0x)
+- [LinkedIn](https://www.linkedin.com/in/ck0xdev/)
+- [X](https://x.com/ck0xdev)
