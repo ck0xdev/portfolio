@@ -54,12 +54,6 @@ const nextConfig: NextConfig = {
         destination: "https://ck0x.me/:path*",
         permanent: true,
       },
-      {
-        source: "/:path*",
-        has: [{ type: "host", value: "www.ck0x.me" }],
-        destination: "https://ck0x.me/:path*",
-        permanent: true,
-      },
     ];
   },
 };
